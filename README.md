@@ -1,0 +1,1 @@
+# Using public data set Nasalseg to create pretrain Unet
